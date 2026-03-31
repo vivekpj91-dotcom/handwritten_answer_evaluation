@@ -1,0 +1,29 @@
+# EduGrade — Python dependencies
+
+# Core
+flask>=3.0.0
+flask-cors>=4.0.0
+werkzeug>=3.0.0
+
+# Image processing
+opencv-python>=4.9.0
+numpy>=1.26.0
+Pillow>=10.0.0
+
+# OCR
+easyocr>=1.7.1
+
+# NLP / Evaluation
+sentence-transformers>=2.7.0
+scikit-learn>=1.4.0
+
+# PDF parsing (install at least one)
+pdfplumber>=0.11.0        # best for layout-aware extraction
+ PyPDF2>=3.0.0           # lightweight fallback
+ pymupdf>=1.24.0         # fastest, needs libmupdf
+
+# Optional spell check
+ textblob>=0.18.0        # disabled — breaks technical keywords
+
+# Database
+# sqlite3 is built into Python standard library
