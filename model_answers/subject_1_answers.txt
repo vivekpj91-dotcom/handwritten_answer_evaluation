@@ -1,5 +1,0 @@
-Question 1 (3 marks)
-Answer: digital image processing improves image quality
-
-Question 2 (7 marks)
-Answer: histogram equalization improves contrast

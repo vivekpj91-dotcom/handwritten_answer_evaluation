@@ -1,11 +1,28 @@
 __pycache__/
 **/__pycache__/
 *.py[cod]
+.venv/
+venv/
+env/
+ENV/
+node_modules/
+edugrade/node_modules/
+.expo/
+dist/
+build/
+web-build/
 *.db
 *.db-*
 .env
 .env.*
 !.env.example
+uploads/
+temp/
+model_answers/
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
 *.pem
 *.key
 *.p8
@@ -16,3 +33,5 @@ service-account*.json
 google-credentials*.json
 credentials.json
 token.json
+EduGrade_Updated_Project_Spec.pdf
+WhatsApp Image*.jpeg
